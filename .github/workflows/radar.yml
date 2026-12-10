@@ -1,0 +1,34 @@
+name: Actualizar PulsoRadar
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar-datos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install feedparser
+
+      - name: Ejecutar motor RSS
+        run: python actualizar_radar.py
+
+      - name: Guardar cambios en datos_radar.json
+        run: |
+          git config user.name "PulsoRadar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add datos_radar.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Actualización automática del radar" && git push)
