@@ -1,9 +1,152 @@
 {
-  "actualizado_utc": "2026-12-16 20:53 UTC",
+  "actualizado_utc": "2026-12-17 05:09 UTC",
   "total": 60,
   "senales": [
     {
-      "id": 3014741340389834088,
+      "id": 2369374031553499592,
+      "titulo": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "resumen": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "rumor",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+    },
+    {
+      "id": 4864198037248529429,
+      "titulo": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "resumen": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"
+    },
+    {
+      "id": 4954339149004958181,
+      "titulo": "Google AI Studio: Publish more, see your data, track usage",
+      "resumen": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+    },
+    {
+      "id": 1681373590443594038,
+      "titulo": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "resumen": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+    },
+    {
+      "id": 4096011513817707452,
+      "titulo": "Tuning evaluation metrics to your agent's domain",
+      "resumen": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/"
+    },
+    {
+      "id": 4069787634212623379,
+      "titulo": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "resumen": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+    },
+    {
+      "id": 3009833888374383670,
+      "titulo": "What's new in TensorFlow 2.22",
+      "resumen": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "critico",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+    },
+    {
+      "id": 1801942074538521105,
+      "titulo": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "resumen": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
+    },
+    {
+      "id": 8805194843682123687,
+      "titulo": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "resumen": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+    },
+    {
+      "id": 8261376906814492574,
+      "titulo": "Bringing Health AI to the Edge with MedGemma 2",
+      "resumen": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"
+    },
+    {
+      "id": 3553128788503712911,
+      "titulo": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "resumen": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"
+    },
+    {
+      "id": 2756878861493818239,
+      "titulo": "On-device structured decisions in Google AI Edge Gallery",
+      "resumen": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive...",
+      "fuente": "Google Developers",
+      "categoria": "IA & APIs",
+      "impacto": "critico",
+      "fecha_iso": "2026-12-17T05:09:33.658499+00:00",
+      "timestamp": 1797484173,
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/"
+    },
+    {
+      "id": 7575818838581549865,
+      "titulo": "GitHub Copilot is now generally available in Xcode",
+      "resumen": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post...",
+      "fuente": "GitHub Changelog",
+      "categoria": "Motores & Dev",
+      "impacto": "actualizacion",
+      "fecha_iso": "2026-12-17T01:09:56+00:00",
+      "timestamp": 1797469796,
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "id": 7275174866923976167,
       "titulo": "How to design a recognizable character for your video game",
       "resumen": "Learn the basics of recognizable game character design: silhouette, shape, color, proportion, and movement, plus how to make a ready-made character your own.",
       "fuente": "Unity Blog",
@@ -14,139 +157,29 @@
       "url": "https://unity.com/blog/design-recognizable-video-game-characters"
     },
     {
-      "id": 4328743742436140059,
-      "titulo": "Evaluating sandbox agents with Harbor on Gemini platform",
-      "resumen": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "rumor",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
-    },
-    {
-      "id": 7430178454315360768,
-      "titulo": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "resumen": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
+      "id": 6762024035441065171,
+      "titulo": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "resumen": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post...",
+      "fuente": "GitHub Changelog",
+      "categoria": "Motores & Dev",
       "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"
+      "fecha_iso": "2026-12-16T21:58:26+00:00",
+      "timestamp": 1797458306,
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
     },
     {
-      "id": 7977745785610939845,
-      "titulo": "Google AI Studio: Publish more, see your data, track usage",
-      "resumen": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
+      "id": 5997272338958612565,
+      "titulo": "Enterprise teams now support up to 15,000 members",
+      "resumen": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post...",
+      "fuente": "GitHub Changelog",
+      "categoria": "Motores & Dev",
       "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+      "fecha_iso": "2026-12-16T21:24:56+00:00",
+      "timestamp": 1797456296,
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
     },
     {
-      "id": 2902692431755966801,
-      "titulo": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
-      "resumen": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
-    },
-    {
-      "id": 5153002355080461681,
-      "titulo": "Tuning evaluation metrics to your agent's domain",
-      "resumen": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/"
-    },
-    {
-      "id": 1346503460240652945,
-      "titulo": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
-      "resumen": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
-    },
-    {
-      "id": 5291640134624332020,
-      "titulo": "What's new in TensorFlow 2.22",
-      "resumen": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "critico",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
-    },
-    {
-      "id": 6691339772584987314,
-      "titulo": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
-      "resumen": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
-    },
-    {
-      "id": 5963867805033433073,
-      "titulo": "Securing machine-to-machine access to Gemini Enterprise agents",
-      "resumen": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
-    },
-    {
-      "id": 6446203741373758268,
-      "titulo": "Bringing Health AI to the Edge with MedGemma 2",
-      "resumen": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"
-    },
-    {
-      "id": 821520067571478725,
-      "titulo": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
-      "resumen": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"
-    },
-    {
-      "id": 2549574298708234227,
-      "titulo": "On-device structured decisions in Google AI Edge Gallery",
-      "resumen": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive...",
-      "fuente": "Google Developers",
-      "categoria": "IA & APIs",
-      "impacto": "critico",
-      "fecha_iso": "2026-12-16T20:53:41.200254+00:00",
-      "timestamp": 1797454421,
-      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/"
-    },
-    {
-      "id": 5284915196240470843,
+      "id": 1131690808403685817,
       "titulo": "Assign code scanning alerts to agentic autofix via REST API",
       "resumen": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post...",
       "fuente": "GitHub Changelog",
@@ -157,7 +190,7 @@
       "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
     },
     {
-      "id": 6339115885288621781,
+      "id": 8600949586734356541,
       "titulo": "MCP Apps in the GitHub Copilot app",
       "resumen": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
       "fuente": "GitHub Changelog",
@@ -168,7 +201,7 @@
       "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
     },
     {
-      "id": 6256199886471193036,
+      "id": 3719121910592356671,
       "titulo": "New IP ranges for GitHub Enterprise Importer",
       "resumen": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise...",
       "fuente": "GitHub Changelog",
@@ -179,7 +212,7 @@
       "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
     },
     {
-      "id": 3931684324447302689,
+      "id": 3104392268181655338,
       "titulo": "Download GitHub Enterprise Server licenses with the REST API",
       "resumen": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post...",
       "fuente": "GitHub Changelog",
@@ -190,7 +223,7 @@
       "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/"
     },
     {
-      "id": 7888009450917772059,
+      "id": 369761243735131908,
       "titulo": "Weekly scheduled AI scans for repositories",
       "resumen": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post...",
       "fuente": "GitHub Changelog",
@@ -201,7 +234,7 @@
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
     },
     {
-      "id": 5925901897166973012,
+      "id": 5597168641936979135,
       "titulo": "Secret scanning adds detectors for Datadog and Siemens",
       "resumen": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The...",
       "fuente": "GitHub Changelog",
@@ -212,7 +245,7 @@
       "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
     },
     {
-      "id": 8126106063703797727,
+      "id": 1507387426594356367,
       "titulo": "On-demand secret scanning expands to VS Code Chat",
       "resumen": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post...",
       "fuente": "GitHub Changelog",
@@ -223,7 +256,7 @@
       "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
     },
     {
-      "id": 5572566064965130729,
+      "id": 4368051545574966949,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Fixed Explosive...",
       "fuente": "Steam News",
@@ -234,7 +267,7 @@
       "url": "https://store.steampowered.com/news/299505/"
     },
     {
-      "id": 1025465258148407738,
+      "id": 6393821637508340241,
       "titulo": "How Deutsche Telekom turns conversation into connection",
       "resumen": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "fuente": "OpenAI Blog",
@@ -245,7 +278,7 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "id": 7476808779321325550,
+      "id": 4920096604192867721,
       "titulo": "How Brex is testing Daybreak to speed up security reviews",
       "resumen": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "fuente": "OpenAI Blog",
@@ -256,7 +289,7 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     {
-      "id": 6032950646854427342,
+      "id": 8370422505792291024,
       "titulo": "Our new XR e-book is here: Build XR with Unity: Android XR XREAL AURA",
       "resumen": "Download the free Build XR with Unity: XREAL AURA e-book. Learn eye and hand tracking, foveated rendering, and AI-assisted workflows for Android XR glasses.",
       "fuente": "Unity Blog",
@@ -267,40 +300,7 @@
       "url": "https://unity.com/blog/our-new-xr-e-book-is-here-build-xr-with-unity:-android-xr-xreal-aura"
     },
     {
-      "id": 6106148046686662878,
-      "titulo": "GitHub Copilot models deprecated on December 14, 2026",
-      "resumen": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post...",
-      "fuente": "GitHub Changelog",
-      "categoria": "Motores & Dev",
-      "impacto": "critico",
-      "fecha_iso": "2026-12-15T21:59:30+00:00",
-      "timestamp": 1797371970,
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
-    },
-    {
-      "id": 1405120044099566182,
-      "titulo": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "resumen": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub...",
-      "fuente": "GitHub Changelog",
-      "categoria": "Motores & Dev",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-15T21:31:11+00:00",
-      "timestamp": 1797370271,
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
-    },
-    {
-      "id": 1185491309694152547,
-      "titulo": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "resumen": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post...",
-      "fuente": "GitHub Changelog",
-      "categoria": "Motores & Dev",
-      "impacto": "actualizacion",
-      "fecha_iso": "2026-12-15T21:10:27+00:00",
-      "timestamp": 1797369027,
-      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
-    },
-    {
-      "id": 1283091011376220901,
+      "id": 2314725234323326094,
       "titulo": "Dynamic Weird Machine Programming",
       "resumen": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "fuente": "OpenAI Blog",
@@ -311,7 +311,7 @@
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
-      "id": 5544885994968832497,
+      "id": 7243241579322827134,
       "titulo": "The judgement bubble",
       "resumen": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "fuente": "OpenAI Blog",
@@ -322,7 +322,7 @@
       "url": "https://openai.com/index/the-judgement-bubble"
     },
     {
-      "id": 741022815165047713,
+      "id": 889056968692030469,
       "titulo": "How Meesho lets AI clear low-risk pull requests",
       "resumen": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "fuente": "OpenAI Blog",
@@ -333,7 +333,7 @@
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     {
-      "id": 3506011193504385746,
+      "id": 473595873935616458,
       "titulo": "AI use is accelerating. So is the gap between companies.",
       "resumen": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "fuente": "OpenAI Blog",
@@ -344,7 +344,7 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027"
     },
     {
-      "id": 7367920149600293670,
+      "id": 4037631661537176272,
       "titulo": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
       "resumen": "Five Unity employees won an internal game jam with Unity Spark, Unity's AI game creation tool. See the five games they built and what drove each idea.",
       "fuente": "Unity Blog",
@@ -355,7 +355,7 @@
       "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026"
     },
     {
-      "id": 4954058588304852473,
+      "id": 5382135839615529315,
       "titulo": "2026's brightest stars: Spotlight on our best Industry customer stories",
       "resumen": "See how BMW, Mercedes-Benz, Lockheed Martin, and TIER IV are shaping automotive, physical AI, defense, and data in our best of 2026 customer stories.",
       "fuente": "Unity Blog",
@@ -366,7 +366,7 @@
       "url": "https://unity.com/blog/best-of-2026-industry-customer-stories"
     },
     {
-      "id": 8068112501026521423,
+      "id": 2438950065236266844,
       "titulo": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
       "resumen": "More than 3.5 million donors gave to 157,000 organizations on Stripe this Giving Tuesday. We’ve also added new features to help nonprofits accept agentic donations, distribute money globally, and expand their...",
       "fuente": "Stripe Blog",
@@ -377,7 +377,7 @@
       "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027"
     },
     {
-      "id": 4653026894064897429,
+      "id": 8476335510592669708,
       "titulo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "resumen": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "fuente": "OpenAI Blog",
@@ -388,7 +388,7 @@
       "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     {
-      "id": 6724643310853579930,
+      "id": 1447852477237789766,
       "titulo": "Meet Skydive",
       "resumen": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "fuente": "OpenAI Blog",
@@ -399,7 +399,7 @@
       "url": "https://openai.com/index/meet-skydive"
     },
     {
-      "id": 8513821390120180792,
+      "id": 8561797849771750669,
       "titulo": "Is insurance the answer?",
       "resumen": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "fuente": "OpenAI Blog",
@@ -410,7 +410,7 @@
       "url": "https://openai.com/index/is-insurance-the-answer"
     },
     {
-      "id": 5056822983801144417,
+      "id": 5296714563515074670,
       "titulo": "Preserving human understanding in the age of superintelligence",
       "resumen": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "fuente": "OpenAI Blog",
@@ -421,7 +421,7 @@
       "url": "https://openai.com/index/preserving-human-understanding"
     },
     {
-      "id": 1200651393763660033,
+      "id": 3988194448781938122,
       "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "resumen": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "fuente": "OpenAI Blog",
@@ -432,7 +432,7 @@
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
     },
     {
-      "id": 3803346150610253468,
+      "id": 8552202289118926429,
       "titulo": "How teams across MIXI build software with Codex",
       "resumen": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "fuente": "OpenAI Blog",
@@ -443,7 +443,7 @@
       "url": "https://openai.com/business/customer-stories/mixi-codex"
     },
     {
-      "id": 3388333040399921029,
+      "id": 7772216531694210322,
       "titulo": "Stefanie put her Italian-American family in a video game with Unity Spark",
       "resumen": "Stefanie used Unity Spark to turn her loud Italian-American family, Sunday sauce and all, into a game her cousins can play and add to.",
       "fuente": "Unity Blog",
@@ -454,7 +454,7 @@
       "url": "https://unity.com/blog/stefanie-family-game-unity-spark"
     },
     {
-      "id": 7615277031339706921,
+      "id": 3523063985681323221,
       "titulo": "Find your video game idea in 10 questions",
       "resumen": "Stuck on what to make? This game idea generator is a set of 10 questions that turns a blank page into a one-sentence game idea you can build in Unity Spark.",
       "fuente": "Unity Blog",
@@ -465,7 +465,7 @@
       "url": "https://unity.com/blog/game-idea-generator"
     },
     {
-      "id": 8800805567869478304,
+      "id": 6872382009182971095,
       "titulo": "Expanding Stripe Radar to protect AI companies from token abuse",
       "resumen": "You can now more easily add abuse checks to your sign-up and login flows and block abuse across more payment methods and checkout surfaces. You can also evaluate a customer’s overall risk of fraud and abuse...",
       "fuente": "Stripe Blog",
@@ -476,7 +476,7 @@
       "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse"
     },
     {
-      "id": 7531453844708964389,
+      "id": 4331951915897051167,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial...",
       "fuente": "Steam News",
@@ -487,7 +487,7 @@
       "url": "https://store.steampowered.com/news/298873/"
     },
     {
-      "id": 8504898777439923510,
+      "id": 8473828486169587010,
       "titulo": "Godot Wild Jam #100 🎉",
       "resumen": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself.",
       "fuente": "Godot Engine",
@@ -498,7 +498,7 @@
       "url": "https://godotengine.org/article/godot-wild-jam-100/"
     },
     {
-      "id": 1299855336508482635,
+      "id": 1385481207035963947,
       "titulo": "Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts",
       "resumen": "Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.",
       "fuente": "Unity Blog",
@@ -509,7 +509,7 @@
       "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines"
     },
     {
-      "id": 7747851458004685521,
+      "id": 4029833038945751001,
       "titulo": "How Vespertales uses custom flood fill lighting in Unity",
       "resumen": "Nebli Games Studios on developing a custom flood fill lighting system for Vespertales, bringing dynamic lighting and soft shadows to a procedural world.",
       "fuente": "Unity Blog",
@@ -520,7 +520,7 @@
       "url": "https://unity.com/blog/vespertales-flood-fill-light"
     },
     {
-      "id": 445730132231327322,
+      "id": 5467259841856856717,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke...",
       "fuente": "Steam News",
@@ -531,7 +531,7 @@
       "url": "https://store.steampowered.com/news/298588/"
     },
     {
-      "id": 7706173856841916469,
+      "id": 6178161155938346826,
       "titulo": "Godot 4.8 – Putting all the pieces together",
       "resumen": "Like any good jigsaw, the excitement of sharing Godot 4.8 is both in relishing the finished product as well as the joy of assembling the puzzle. All of these parts, and more, come together to make the complete...",
       "fuente": "Godot Engine",
@@ -542,7 +542,7 @@
       "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/"
     },
     {
-      "id": 5532128694612764381,
+      "id": 6792584614235232503,
       "titulo": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
       "resumen": "To see which products and business models are outpacing the market, we ranked AI companies on Stripe using a composite score that combines year-over-year payment volume growth, recent payment volume growth,...",
       "fuente": "Stripe Blog",
@@ -553,7 +553,7 @@
       "url": "https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data"
     },
     {
-      "id": 1952620542556557605,
+      "id": 5038649385961646804,
       "titulo": "Launch and grow your business faster with Stripe in Claude Duet",
       "resumen": "Today, we’re expanding what you can delegate to Claude Duet with Stripe so you can build, launch, and run your business faster. Describe what you want to achieve, like building an app, setting up your...",
       "fuente": "Stripe Blog",
@@ -564,7 +564,7 @@
       "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet"
     },
     {
-      "id": 3168314463629628782,
+      "id": 424551354768016201,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the...",
       "fuente": "Steam News",
@@ -575,7 +575,7 @@
       "url": "https://store.steampowered.com/news/298269/"
     },
     {
-      "id": 233359178714128311,
+      "id": 1597335416011486973,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
       "fuente": "Steam News",
@@ -586,7 +586,7 @@
       "url": "https://store.steampowered.com/news/298076/"
     },
     {
-      "id": 7403556355591872272,
+      "id": 6606120258519120143,
       "titulo": "Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7",
       "resumen": "Unity 6.7 LTS is here with Project Auditor, Surface Cache GI, Neural Texture Compression, and Unity CLI. See what's new and how to prepare for Unity 7.",
       "fuente": "Unity Blog",
@@ -597,7 +597,7 @@
       "url": "https://unity.com/blog/unity-6.7-lts-is-now-available"
     },
     {
-      "id": 6388709616379598380,
+      "id": 5118269162949282248,
       "titulo": "Reaching the goal: When is your game ready to publish?",
       "resumen": "How do you know your first video game is finished? Learn how to define “done,” cut features, fix the bugs that matter, and check your game before you share it.",
       "fuente": "Unity Blog",
@@ -608,7 +608,7 @@
       "url": "https://unity.com/blog/when-is-your-video-game-ready-to-publish"
     },
     {
-      "id": 7781977653010098913,
+      "id": 7818362820244038207,
       "titulo": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
       "resumen": "AstralShift built custom Unity Timeline tracks and clips to schedule enemy waves, quests, and boss fights across each 12-minute run in roguelite Hell Maiden.",
       "fuente": "Unity Blog",
@@ -619,7 +619,7 @@
       "url": "https://unity.com/blog/hell-maiden-unity-timeline-level-design"
     },
     {
-      "id": 8743731237157090668,
+      "id": 1982448204683675404,
       "titulo": "Team Fortress 2 Update Released",
       "resumen": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the...",
       "fuente": "Steam News",
@@ -630,7 +630,7 @@
       "url": "https://store.steampowered.com/news/297840/"
     },
     {
-      "id": 7291688783688931379,
+      "id": 8114360144337127405,
       "titulo": "Release candidate: Godot 4.8 RC 3",
       "resumen": "All critical regressions resolved; the end is in sight!",
       "fuente": "Godot Engine",
@@ -641,7 +641,7 @@
       "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/"
     },
     {
-      "id": 8600746586370400129,
+      "id": 7776181464085009677,
       "titulo": "Egor missed his wife, so he built her a Viking game with Unity Spark",
       "resumen": "Egor missed his wife on a long trip, so he used Unity Spark to build her a Viking game with her as the hero. Here is why he made it and how.",
       "fuente": "Unity Blog",
@@ -652,7 +652,7 @@
       "url": "https://unity.com/blog/egor-viking-game-unity-spark"
     },
     {
-      "id": 2744323203080019771,
+      "id": 602496428732411433,
       "titulo": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
       "resumen": "OpenRouter analyzed quadrillions of tokens used across 209 billion requests from December 2025 through November 30, 2026 to track which models people used, what they used them for, and how token prices changed.",
       "fuente": "Stripe Blog",
